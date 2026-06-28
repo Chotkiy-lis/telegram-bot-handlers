@@ -1,8 +1,10 @@
 {
   "name": "my-bot",
   "version": "1.0.0",
+  "main": "src/index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
   },
   "dependencies": {
     "canvas": "^3.2.3",
